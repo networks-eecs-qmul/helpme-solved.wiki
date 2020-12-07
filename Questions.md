@@ -18,5 +18,5 @@ It is simple like this! As the list grows, there might be the need for better or
 
 ## List of questions
 
-* {Latex} [How to use latexdiff to track changes to abstract?](https://github.com/networks-eecs-qmul/helpme-solved/wiki/How-to-use-latexdiff-to-track-changes-to-abstract%3F) 
+* {Latex} [How to use latexdiff to track changes to abstract?](https://github.com/networks-eecs-qmul/helpme-solved/wiki/%7BLatex%7D-How-to-use-latexdiff-to-track-changes-to-abstract%3F) 
 
