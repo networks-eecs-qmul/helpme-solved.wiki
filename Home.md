@@ -2,7 +2,7 @@
 
 Congratulations! You were fortunate to have found an answer for your problem on the #helpme channel 🎉 
 
-As a good samaritan, you want to share this information with the world (or even with future self 👩‍🚀 ).
+As a good samaritan, you want to share this information with the world (or even with your future self 👩‍🚀 ).
  
 So here is how to submit a new entry after you have found an answer:
 
